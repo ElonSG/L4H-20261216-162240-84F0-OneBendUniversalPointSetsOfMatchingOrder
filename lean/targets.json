@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3ea9379a1d4375bcf72c226e8b1a6a4feb123af5e3dd6fae3b502585b3906c71",
-      "source": {
-        "revision": "34577a9dcc1eda21d933da00c4291976a4162da6",
-        "path": "README.md",
-        "sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6",
-        "authors": [
-          "Hazel Everett",
-          "Sylvain Lazard",
-          "Giuseppe Liotta",
-          "Stephen Wismath"
-        ],
-        "locator": "Problem 45, Partial results, one bend",
-        "prior_credit": "Everett, Lazard, Liotta and Wismath construct a suitable point set in convex position and give an embedding algorithm."
-      },
       "reading": {
         "en": {
           "statement": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge.",
@@ -38,7 +23,46 @@
           "title": "每条边至多弯折一次时同阶点集就足够",
           "value": "这种画法无需备用顶点位置。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty graph needs no sites at zero. A straight edge is encoded by taking an interior point on it as its designated bend. No new vertex is created.",
+        "correspondence": {
+          "conclusion": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge.",
+          "correspondence": "The intersection and vertex conditions for the output apply to the union of the two segments. A shared endpoint is the only allowed meeting of distinct incident paths.",
+          "definitions": "Use labels in Fin n. Adjacent pairs are unordered. Closed segments for distinct edges may meet only at images of common labels. The additional vertex test also covers isolated vertices. By Fáry’s theorem planarity of simple graphs is equivalent to admitting such a drawing with unrestricted coordinates. Planarity of the input uses an unrestricted straight drawing. The output uses a bend indexed by each unordered pair. Its two segments intersect exactly at that bend. Only edges impose constraints on this function.",
+          "hypotheses": "Place the vertices injectively on the given sites in the real plane. An edge is a simple polygonal arc of at most two segments. Its bend is unrestricted. Distinct edges meet only at common endpoints and no edge contains another vertex.",
+          "reviewer": "site-review-nz26MZ0cQTyXSocogOR5xkNWC1VY-Atmv_khvqns9js",
+          "scope": "The point set is chosen once per order. Bends are free to lie outside that set and the placement can change with the graph. A fixed assignment of labels to sites is not required.",
+          "source_statement": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge."
+        },
+        "dependencies": "Finite graphs, finite sets, cardinalities and closed segments in the real plane. ",
+        "domains": "Natural orders, finite simple graphs with labeled vertices and finite sets in the real Euclidean plane. ",
+        "evidence": {
+          "audit_sha256": "e6d294be90ce26e43ca1226517c569020cec2fa36e94ac8c015ee2b84c96fec4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "42e25ce5d78f283b5042711db1d07fb933c26db0265e750397de9a81a027048b"
+        },
+        "nonvacuity": "An edgeless graph is planar at every order. A triangle needs three noncollinear points. For a fixed order, take one drawing per labeled planar graph. The finite union of their vertex sets is universal.",
+        "preparer": "site-publication-34577a9dcc1eda21d933da00c4291976a4162da6",
+        "reviewer": "site-review-nz26MZ0cQTyXSocogOR5xkNWC1VY-Atmv_khvqns9js",
+        "source_sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6",
+        "target_digest": "3ea9379a1d4375bcf72c226e8b1a6a4feb123af5e3dd6fae3b502585b3906c71"
+      },
+      "source": {
+        "authors": [
+          "Hazel Everett",
+          "Sylvain Lazard",
+          "Giuseppe Liotta",
+          "Stephen Wismath"
+        ],
+        "locator": "Problem 45, Partial results, one bend",
+        "path": "README.md",
+        "prior_credit": "Everett, Lazard, Liotta and Wismath construct a suitable point set in convex position and give an embedding algorithm.",
+        "revision": "34577a9dcc1eda21d933da00c4291976a4162da6",
+        "sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6"
+      },
+      "state": "ready",
+      "target_digest": "3ea9379a1d4375bcf72c226e8b1a6a4feb123af5e3dd6fae3b502585b3906c71"
     }
   }
 }

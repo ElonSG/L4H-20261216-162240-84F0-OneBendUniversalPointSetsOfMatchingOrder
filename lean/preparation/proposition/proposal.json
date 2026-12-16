@@ -1,0 +1,84 @@
+{
+  "clauses": [
+    {
+      "excerpt": "universal set of $n$ points",
+      "id": "sites",
+      "lean_fragment": "P.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "one bend per edge",
+      "id": "bend",
+      "lean_fragment": "oneBend45 G p b",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-34577a9dcc1eda21d933da00c4291976a4162da6",
+  "reading": {
+    "en": {
+      "contribution": "The extra freedom removes the need for spare vertex sites.",
+      "credit": "Everett, Lazard, Liotta and Wismath construct a suitable point set in convex position and give an embedding algorithm.",
+      "motivation": "Allowing bends frees the edges to leave the straight segments joining their endpoints while keeping the vertices on the same sites.",
+      "statement": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge.",
+      "title": "One bend per edge suffices on a set of matching size"
+    },
+    "zh": {
+      "contribution": "这种画法无需备用顶点位置。",
+      "credit": "Everett、Lazard、Liotta 和 Wismath 构造了满足要求的凸位置点集，并给出嵌入算法。",
+      "motivation": "顶点仍须落在给定点集上。允许一次弯折后，边可以绕开原先两端之间的直线段。",
+      "statement": "对每个 $n$，存在一个含 $n$ 个点的集合，使所有 $n$ 阶简单平面图都能在其上无交叉地画出，每条边至多弯折一次。",
+      "title": "每条边至多弯折一次时同阶点集就足够"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-162240-84F0-OneBendUniversalPointSetsOfMatchingOrder",
+  "review_scope": {
+    "boundary_cases": "The empty graph needs no sites at zero. A straight edge is encoded by taking an interior point on it as its designated bend. No new vertex is created.",
+    "correspondence": {
+      "conclusion": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge.",
+      "correspondence": "The intersection and vertex conditions for the output apply to the union of the two segments. A shared endpoint is the only allowed meeting of distinct incident paths.",
+      "definitions": "Use labels in Fin n. Adjacent pairs are unordered. Closed segments for distinct edges may meet only at images of common labels. The additional vertex test also covers isolated vertices. By Fáry’s theorem planarity of simple graphs is equivalent to admitting such a drawing with unrestricted coordinates. Planarity of the input uses an unrestricted straight drawing. The output uses a bend indexed by each unordered pair. Its two segments intersect exactly at that bend. Only edges impose constraints on this function.",
+      "hypotheses": "Place the vertices injectively on the given sites in the real plane. An edge is a simple polygonal arc of at most two segments. Its bend is unrestricted. Distinct edges meet only at common endpoints and no edge contains another vertex.",
+      "reviewer": "site-review-nz26MZ0cQTyXSocogOR5xkNWC1VY-Atmv_khvqns9js",
+      "scope": "The point set is chosen once per order. Bends are free to lie outside that set and the placement can change with the graph. A fixed assignment of labels to sites is not required.",
+      "source_statement": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge."
+    },
+    "dependencies": "Finite graphs, finite sets, cardinalities and closed segments in the real plane. ",
+    "domains": "Natural orders, finite simple graphs with labeled vertices and finite sets in the real Euclidean plane. ",
+    "nonvacuity": "An edgeless graph is planar at every order. A triangle needs three noncollinear points. For a fixed order, take one drawing per labeled planar graph. The finite union of their vertex sets is universal.",
+    "preparer": "site-publication-34577a9dcc1eda21d933da00c4291976a4162da6",
+    "reviewer": "site-review-nz26MZ0cQTyXSocogOR5xkNWC1VY-Atmv_khvqns9js",
+    "source_sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6",
+    "target_digest": "3ea9379a1d4375bcf72c226e8b1a6a4feb123af5e3dd6fae3b502585b3906c71"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hazel Everett",
+      "Sylvain Lazard",
+      "Giuseppe Liotta",
+      "Stephen Wismath"
+    ],
+    "locator": "Problem 45, Partial results, one bend",
+    "path": "README.md",
+    "prior_credit": "Everett, Lazard, Liotta and Wismath construct a suitable point set in convex position and give an embedding algorithm.",
+    "revision": "34577a9dcc1eda21d933da00c4291976a4162da6",
+    "sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6"
+  },
+  "source_digest": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6",
+  "sources": {
+    "README.md": {
+      "sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Analysis.Convex.Segment\nimport Mathlib.Combinatorics.SimpleGraph.Basic\n\nabbrev Pt45 := EuclideanSpace ℝ (Fin 2)\n\ndef Drawing45 {n : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Pt45) : Prop :=\n  Function.Injective p ∧\n    ∀ u v x y, G.Adj u v → G.Adj x y → s(u,v) ≠ s(x,y) →\n      segment ℝ (p u) (p v) ∩ segment ℝ (p x) (p y) ⊆\n        p '' (({u,v} : Set (Fin n)) ∩ {x,y})\n\ndef Strict45 {n : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Pt45) : Prop :=\n  Drawing45 G p ∧ ∀ u v, G.Adj u v → ∀ w, p w ∈ segment ℝ (p u) (p v) → w = u ∨ w = v\n\ndef planar45 {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=\n  ∃ p, Strict45 G p\n\ndef path45 {n : ℕ} (p : Fin n → Pt45) (b : Sym2 (Fin n) → Pt45)\n    (i j : Fin n) : Set Pt45 :=\n  segment ℝ (p i) (b s(i,j)) ∪ segment ℝ (b s(i,j)) (p j)\n\ndef oneBend45 {n : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Pt45)\n    (b : Sym2 (Fin n) → Pt45) : Prop :=\n  Function.Injective p ∧\n  (∀ i j, G.Adj i j →\n    segment ℝ (p i) (b s(i,j)) ∩ segment ℝ (b s(i,j)) (p j) = {b s(i,j)}) ∧\n  (∀ i j, G.Adj i j → ∀ w, p w ∈ path45 p b i j → w = i ∨ w = j) ∧\n  ∀ i j u v, G.Adj i j → G.Adj u v → s(i,j) ≠ s(u,v) →\n    path45 p b i j ∩ path45 p b u v ⊆\n      p '' (({i,j} : Set (Fin n)) ∩ {u,v})\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, ∃ P : Finset Pt45, P.card = n ∧\n    ∀ G : SimpleGraph (Fin n), planar45 G →\n      ∃ p b, oneBend45 G p b ∧ ∀ i, p i ∈ P",
+    "state": "preparing",
+    "target_digest": "3ea9379a1d4375bcf72c226e8b1a6a4feb123af5e3dd6fae3b502585b3906c71"
+  },
+  "target_id": "proposition"
+}
