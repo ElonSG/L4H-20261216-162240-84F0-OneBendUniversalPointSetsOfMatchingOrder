@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-162240-84F0-OneBendUniversalPointSetsOfMatchingOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3ea9379a1d4375bcf72c226e8b1a6a4feb123af5e3dd6fae3b502585b3906c71",
+      "source": {
+        "revision": "34577a9dcc1eda21d933da00c4291976a4162da6",
+        "path": "README.md",
+        "sha256": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6",
+        "authors": [
+          "Hazel Everett",
+          "Sylvain Lazard",
+          "Giuseppe Liotta",
+          "Stephen Wismath"
+        ],
+        "locator": "Problem 45, Partial results, one bend",
+        "prior_credit": "Everett, Lazard, Liotta and Wismath construct a suitable point set in convex position and give an embedding algorithm."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n$ there is a set of $n$ points on which every simple planar graph of order $n$ can be drawn without crossings using at most one bend per edge.",
+          "title": "One bend per edge suffices on a set of matching size",
+          "value": "The extra freedom removes the need for spare vertex sites."
+        },
+        "zh": {
+          "statement": "对每个 $n$，存在一个含 $n$ 个点的集合，使所有 $n$ 阶简单平面图都能在其上无交叉地画出，每条边至多弯折一次。",
+          "title": "每条边至多弯折一次时同阶点集就足够",
+          "value": "这种画法无需备用顶点位置。"
+        }
+      }
+    }
+  }
 }
