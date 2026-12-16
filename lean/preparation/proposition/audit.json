@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零阶可取空点集，单边可以将折点置于线段中点以满足至多一折。",
+      "clause": "sites",
+      "conclusion": "对每个阶先给一个恰 n 点的点集，之后对同阶图选单射而无需固定图标号。 这项检查对应完整命题中相应的存在性、上界或下界。",
+      "definitions": "逐项核对有限点、严格直线绘制、相交条件及此子句专用构造。对每个阶先给一个恰 n 点的点集，之后对同阶图选单射而无需固定图标号。",
+      "dependencies": "使用论文在凸链上构造点集及其平面图册页嵌入转换。Mathlib 线段实现两段。",
+      "hypotheses": "逐项检查适用的阶范围及图类，使用题面中的简单平面图或指定子类。零阶可取空点集，单边可以将折点置于线段中点以满足至多一折。",
+      "nonvacuity": "零阶可取空点集，单边可以将折点置于线段中点以满足至多一折。 对一般阶使用题面规定的实际图和有限点集。",
+      "quantifiers": "对每个阶先给一个恰 n 点的点集，之后对同阶图选单射而无需固定图标号。",
+      "scope_and_credit": "第51至52行的结论见 Everett、Lazard、Liotta、Wismath DOI 10.1007/s00454-009-9149-3 的 HAL 固定手稿 inria-00431769 定理1及第3节。给定的 n 个点独立于图，折点可因边和图而异。取线段中点可用两段表示无折边，两段交于中点。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶可取空点集，单边可以将折点置于线段中点以满足至多一折。",
+      "clause": "bend",
+      "conclusion": "无向边类型 为无向边提供唯一折点，边内两段仅相交于该点且不会经过别的顶点。 这项检查对应完整命题中相应的存在性、上界或下界。",
+      "definitions": "逐项核对有限点、严格直线绘制、相交条件及此子句专用构造。无向边类型 为无向边提供唯一折点，边内两段仅相交于该点且不会经过别的顶点。",
+      "dependencies": "使用论文在凸链上构造点集及其平面图册页嵌入转换。Mathlib 线段实现两段。",
+      "hypotheses": "逐项检查适用的阶范围及图类，使用题面中的简单平面图或指定子类。零阶可取空点集，单边可以将折点置于线段中点以满足至多一折。",
+      "nonvacuity": "零阶可取空点集，单边可以将折点置于线段中点以满足至多一折。 对一般阶使用题面规定的实际图和有限点集。",
+      "quantifiers": "无向边类型 为无向边提供唯一折点，边内两段仅相交于该点且不会经过别的顶点。",
+      "scope_and_credit": "第51至52行的结论见 Everett、Lazard、Liotta、Wismath DOI 10.1007/s00454-009-9149-3 的 HAL 固定手稿 inria-00431769 定理1及第3节。给定的 n 个点独立于图，折点可因边和图而异。取线段中点可用两段表示无折边，两段交于中点。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "42e25ce5d78f283b5042711db1d07fb933c26db0265e750397de9a81a027048b",
+  "repository": "lean4human/L4H-20261216-162240-84F0-OneBendUniversalPointSetsOfMatchingOrder",
+  "reviewer_operation": "site-review-nz26MZ0cQTyXSocogOR5xkNWC1VY-Atmv_khvqns9js",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第51至52行的结论见 Everett、Lazard、Liotta、Wismath DOI 10.1007/s00454-009-9149-3 的 HAL 固定手稿 inria-00431769 定理1及第3节。给定的 n 个点独立于图，折点可因边和图而异。取线段中点可用两段表示无折边，两段交于中点。 逐项比较提交的 Lean 正文及英文和中文稿，检查图的表示、点集量词和各条边的几何要求。",
+  "source_digest": "1014a436945ef14846d7803e43e48b841b2b4ef3f6611c51a4d1c8f1631e36e6",
+  "target_id": "proposition"
+}
