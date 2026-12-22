@@ -1,0 +1,583 @@
+{
+  "elapsed_seconds": 151.86,
+  "module_count": 115,
+  "successful": 115,
+  "remaining": [],
+  "results": [
+    {
+      "module": "BookIntervals",
+      "exit": 0,
+      "seconds": 3.78
+    },
+    {
+      "module": "PaperLib.Algebra.Divisibility.Defs",
+      "exit": 0,
+      "seconds": 1.39
+    },
+    {
+      "module": "PaperLib.Combinatorics.PlanarIncidence.PolygonalWinding",
+      "exit": 0,
+      "seconds": 2.81
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.Modular",
+      "exit": 0,
+      "seconds": 1.96
+    },
+    {
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.CoarseBoundedness",
+      "exit": 0,
+      "seconds": 2.47
+    },
+    {
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.GraphMinor",
+      "exit": 0,
+      "seconds": 1.71
+    },
+    {
+      "module": "PaperLib.Topology.MetricSpace.BiLipschitz",
+      "exit": 0,
+      "seconds": 2.6
+    },
+    {
+      "module": "PaperLib.Topology.MetricSpace.GromovHyperbolic",
+      "exit": 0,
+      "seconds": 2.71
+    },
+    {
+      "module": "PaperLib.Combinatorics.GraphMinor.Contraction",
+      "exit": 0,
+      "seconds": 1.79
+    },
+    {
+      "module": "PaperLib.Topology.MetricSpace.QuasiIsometry",
+      "exit": 0,
+      "seconds": 2.67
+    },
+    {
+      "module": "ShiftAlgorithm",
+      "exit": 0,
+      "seconds": 3.84
+    },
+    {
+      "module": "Target",
+      "exit": 0,
+      "seconds": 3.15
+    },
+    {
+      "module": "BendLines",
+      "exit": 0,
+      "seconds": 4.38
+    },
+    {
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.RoughlyGeodesic",
+      "exit": 0,
+      "seconds": 8.16
+    },
+    {
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.WordMetric",
+      "exit": 0,
+      "seconds": 2.83
+    },
+    {
+      "module": "TauCeti.Algebra.Group.NormalizerQuotient.Basic",
+      "exit": 0,
+      "seconds": 1.47
+    },
+    {
+      "module": "BendSeparation",
+      "exit": 0,
+      "seconds": 4.31
+    },
+    {
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.MilnorSchwarz",
+      "exit": 0,
+      "seconds": 3.03
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.Walk.Basic",
+      "exit": 0,
+      "seconds": 1.52
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Delete",
+      "exit": 0,
+      "seconds": 1.47
+    },
+    {
+      "module": "BendTrace",
+      "exit": 0,
+      "seconds": 3.99
+    },
+    {
+      "module": "PaperLib.Combinatorics.GraphMinor.PlanarClosedWalk.Basic",
+      "exit": 0,
+      "seconds": 2.66
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.Walk.Decomposition",
+      "exit": 0,
+      "seconds": 1.42
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps",
+      "exit": 0,
+      "seconds": 1.38
+    },
+    {
+      "module": "GraphBends",
+      "exit": 0,
+      "seconds": 3.91
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.EdgeEnds",
+      "exit": 0,
+      "seconds": 1.24
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Union",
+      "exit": 0,
+      "seconds": 1.29
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Basic",
+      "exit": 0,
+      "seconds": 0.78
+    },
+    {
+      "module": "IntegerLayout",
+      "exit": 0,
+      "seconds": 3.91
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.Walk.Trace",
+      "exit": 0,
+      "seconds": 1.37
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Isomorphism",
+      "exit": 0,
+      "seconds": 1.57
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Excess",
+      "exit": 0,
+      "seconds": 1.74
+    },
+    {
+      "module": "BookGraph",
+      "exit": 0,
+      "seconds": 4.24
+    },
+    {
+      "module": "RankSpacing",
+      "exit": 0,
+      "seconds": 4.2
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Simple",
+      "exit": 0,
+      "seconds": 1.63
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Residual",
+      "exit": 0,
+      "seconds": 1.58
+    },
+    {
+      "module": "LayoutStretch",
+      "exit": 0,
+      "seconds": 3.89
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Shift",
+      "exit": 0,
+      "seconds": 1.71
+    },
+    {
+      "module": "TauCeti.Combinatorics.Quiver.Prefunctor",
+      "exit": 0,
+      "seconds": 0.96
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Dart",
+      "exit": 0,
+      "seconds": 1.3
+    },
+    {
+      "module": "LayoutUniversal",
+      "exit": 0,
+      "seconds": 3.92
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Flow",
+      "exit": 0,
+      "seconds": 2.03
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Walk",
+      "exit": 0,
+      "seconds": 1.52
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Paths",
+      "exit": 0,
+      "seconds": 1.54
+    },
+    {
+      "module": "BookSchedule",
+      "exit": 0,
+      "seconds": 3.99
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph",
+      "exit": 0,
+      "seconds": 1.6
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Augmentation",
+      "exit": 0,
+      "seconds": 1.9
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Distance",
+      "exit": 0,
+      "seconds": 1.42
+    },
+    {
+      "module": "BookCanonical",
+      "exit": 0,
+      "seconds": 4.08
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.Component",
+      "exit": 0,
+      "seconds": 1.6
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.AugmentingPath",
+      "exit": 0,
+      "seconds": 1.56
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Decomposition",
+      "exit": 0,
+      "seconds": 2.53
+    },
+    {
+      "module": "CanonicalUniversal",
+      "exit": 0,
+      "seconds": 3.96
+    },
+    {
+      "module": "TauCeti.Combinatorics.Graph.Connectivity.CutVertex",
+      "exit": 0,
+      "seconds": 1.42
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.ShortestAugmentation",
+      "exit": 0,
+      "seconds": 1.69
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.VertexSplitting",
+      "exit": 0,
+      "seconds": 1.77
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.MixedCapacity",
+      "exit": 0,
+      "seconds": 1.79
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk",
+      "exit": 0,
+      "seconds": 1.48
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.CutVertex",
+      "exit": 0,
+      "seconds": 1.48
+    },
+    {
+      "module": "TauCeti.Data.ENat.Lattice",
+      "exit": 0,
+      "seconds": 1.37
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Menger.Vertex",
+      "exit": 0,
+      "seconds": 1.51
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+      "exit": 0,
+      "seconds": 1.48
+    },
+    {
+      "module": "TauCeti.Data.Fin.Basic",
+      "exit": 0,
+      "seconds": 2.08
+    },
+    {
+      "module": "TauCeti.Data.Int.Cast.Basic",
+      "exit": 0,
+      "seconds": 0.85
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.CycleGraph",
+      "exit": 0,
+      "seconds": 1.42
+    },
+    {
+      "module": "TauCeti.Data.Setoid.Basic",
+      "exit": 0,
+      "seconds": 0.96
+    },
+    {
+      "module": "TauCeti.GroupTheory.GroupAction.Closure",
+      "exit": 0,
+      "seconds": 1.2
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Basic",
+      "exit": 0,
+      "seconds": 2.0
+    },
+    {
+      "module": "PaperLib.Combinatorics.SimpleGraph.Chordal.Defs",
+      "exit": 0,
+      "seconds": 1.77
+    },
+    {
+      "module": "TauCeti.Algebra.GroupAction.OrbitRelQuotient",
+      "exit": 0,
+      "seconds": 2.54
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Cycle.Reversal",
+      "exit": 0,
+      "seconds": 1.56
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Partition",
+      "exit": 0,
+      "seconds": 1.98
+    },
+    {
+      "module": "PaperLib.Combinatorics.SimpleGraph.Chordal.Elimination",
+      "exit": 0,
+      "seconds": 1.82
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.OrbitCount.Basic",
+      "exit": 0,
+      "seconds": 1.83
+    },
+    {
+      "module": "TauCeti.Order.Lattice.Submodular",
+      "exit": 0,
+      "seconds": 1.32
+    },
+    {
+      "module": "TauCeti.Order.Partition.Finpartition",
+      "exit": 0,
+      "seconds": 2.08
+    },
+    {
+      "module": "PaperLib.Combinatorics.SimpleGraph.Chordal.Perfection",
+      "exit": 0,
+      "seconds": 2.37
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.MinimumCut.Basic",
+      "exit": 0,
+      "seconds": 1.82
+    },
+    {
+      "module": "TauCeti.Combinatorics.NoncrossingPartition.Basic",
+      "exit": 0,
+      "seconds": 1.8
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.OrbitCount.FinRotate",
+      "exit": 0,
+      "seconds": 1.7
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.Cograph",
+      "exit": 0,
+      "seconds": 2.06
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.AuxiliaryTerminals.Basic",
+      "exit": 0,
+      "seconds": 1.71
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.SwapFactors",
+      "exit": 0,
+      "seconds": 2.0
+    },
+    {
+      "module": "TopologicalBridge",
+      "exit": 0,
+      "seconds": 4.25
+    },
+    {
+      "module": "PaperLib.NumberTheory.PseudoCographsPolar.Cograph",
+      "exit": 0,
+      "seconds": 2.06
+    },
+    {
+      "module": "TauCeti.Combinatorics.Enumerative.PerfectMatching",
+      "exit": 0,
+      "seconds": 2.2
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.AuxiliaryTerminals.Paths",
+      "exit": 0,
+      "seconds": 1.71
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Splice",
+      "exit": 0,
+      "seconds": 1.77
+    },
+    {
+      "module": "PaperLib.NumberTheory.PseudoCographsPolar.PseudoCograph",
+      "exit": 0,
+      "seconds": 2.48
+    },
+    {
+      "module": "TauCeti.Combinatorics.ChordDiagram",
+      "exit": 0,
+      "seconds": 1.94
+    },
+    {
+      "module": "TauCeti.Combinatorics.Network.Menger.SetToSet",
+      "exit": 0,
+      "seconds": 1.46
+    },
+    {
+      "module": "PaperLib.Combinatorics.GraphMinor.InfiniteEnds.Rays",
+      "exit": 0,
+      "seconds": 2.66
+    },
+    {
+      "module": "TauCeti.Combinatorics.RibbonGraph.Contraction",
+      "exit": 0,
+      "seconds": 1.81
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger",
+      "exit": 0,
+      "seconds": 1.64
+    },
+    {
+      "module": "PaperLib.Combinatorics.GraphMinor.PlanarClosedWalk.WalkAlgebra",
+      "exit": 0,
+      "seconds": 3.03
+    },
+    {
+      "module": "PaperLib.Combinatorics.RibbonGraph.Contraction",
+      "exit": 0,
+      "seconds": 1.92
+    },
+    {
+      "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+      "exit": 0,
+      "seconds": 1.74
+    },
+    {
+      "module": "PaperLib.Combinatorics.GraphMinor.PlanarClosedWalk.RotationMap",
+      "exit": 0,
+      "seconds": 3.56
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.ThomassenPlanarMap",
+      "exit": 0,
+      "seconds": 8.07
+    },
+    {
+      "module": "PaperLib.Combinatorics.PlanarIncidence.StraightLineRotation",
+      "exit": 0,
+      "seconds": 4.39
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.PlanarMapSurgery",
+      "exit": 0,
+      "seconds": 2.13
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.ThomassenContractible",
+      "exit": 0,
+      "seconds": 2.92
+    },
+    {
+      "module": "PaperLib.Combinatorics.PlanarIncidence.StraightLineEuler",
+      "exit": 0,
+      "seconds": 4.41
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.PlanarMapSplit",
+      "exit": 0,
+      "seconds": 2.41
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.PlanarMapChord",
+      "exit": 0,
+      "seconds": 3.93
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.WagnerPlanarMap",
+      "exit": 0,
+      "seconds": 7.39
+    },
+    {
+      "module": "PaperLib.Combinatorics.StructuralDecomposition.NearTriangulation",
+      "exit": 0,
+      "seconds": 2.36
+    },
+    {
+      "module": "CanonicalOrderPeel",
+      "exit": 0,
+      "seconds": 6.52
+    },
+    {
+      "module": "CanonicalNear",
+      "exit": 0,
+      "seconds": 4.37
+    },
+    {
+      "module": "PlanarMapUniversal",
+      "exit": 0,
+      "seconds": 3.95
+    },
+    {
+      "module": "MaximalMap",
+      "exit": 0,
+      "seconds": 3.96
+    },
+    {
+      "module": "RotationBridge",
+      "exit": 0,
+      "seconds": 4.17
+    },
+    {
+      "module": "BlockLayout",
+      "exit": 0,
+      "seconds": 4.24
+    },
+    {
+      "module": "Components",
+      "exit": 0,
+      "seconds": 3.99
+    },
+    {
+      "module": "Solution",
+      "exit": 0,
+      "seconds": 3.92
+    }
+  ]
+}
