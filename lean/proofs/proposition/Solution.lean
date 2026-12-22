@@ -3,5 +3,3 @@ import Target
 import D5.S3.Combinatorics.Graph.OneBendUniversal.Universal
 
 theorem wishpool_solution : wishpool_target_prop := MonotoneBook.exact_universal
-
-#print axioms wishpool_solution
